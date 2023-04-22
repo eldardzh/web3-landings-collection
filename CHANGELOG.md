@@ -7,3 +7,4 @@ This log tracks architectural and documentation refinements.
 - `2023-04-20` — contact block tidy
 - `2023-04-21` — license notice
 - `2023-04-21` — badges + status
+- `2023-04-22` — production status update
