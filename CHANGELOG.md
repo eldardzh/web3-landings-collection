@@ -11,3 +11,4 @@ This log tracks architectural and documentation refinements.
 - `2023-07-31` — badges + status
 - `2023-11-23` — link external references
 - `2023-11-25` — terminology cleanup
+- `2023-12-27` — surface key invariants
