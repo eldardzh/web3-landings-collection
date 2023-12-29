@@ -13,3 +13,4 @@ This log tracks architectural and documentation refinements.
 - `2023-11-25` — terminology cleanup
 - `2023-12-27` — surface key invariants
 - `2023-12-28` — clarify component responsibilities
+- `2023-12-29` — refine engineering invariants
