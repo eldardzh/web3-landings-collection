@@ -14,3 +14,4 @@ This log tracks architectural and documentation refinements.
 - `2023-12-27` — surface key invariants
 - `2023-12-28` — clarify component responsibilities
 - `2023-12-29` — refine engineering invariants
+- `2024-07-10` — trailing whitespace
