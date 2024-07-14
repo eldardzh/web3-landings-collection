@@ -17,3 +17,4 @@ This log tracks architectural and documentation refinements.
 - `2024-07-10` — trailing whitespace
 - `2024-07-11` — production status update
 - `2024-07-12` — ADR — chain-agnostic boundary
+- `2024-07-14` — expand 'My Role' section
