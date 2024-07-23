@@ -21,3 +21,4 @@ This log tracks architectural and documentation refinements.
 - `2024-07-19` — license notice
 - `2024-07-22` — rephrase capabilities
 - `2024-07-23` — more precise stack list
+- `2024-07-23` — capabilities — clarify wording
