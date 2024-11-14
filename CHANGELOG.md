@@ -26,3 +26,4 @@ This log tracks architectural and documentation refinements.
 - `2024-07-25` — refine engineering invariants
 - `2024-11-11` — improve mermaid diagram
 - `2024-11-11` — more precise stack list
+- `2024-11-14` — rephrase TL;DR
