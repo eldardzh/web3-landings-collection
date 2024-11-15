@@ -29,3 +29,4 @@ This log tracks architectural and documentation refinements.
 - `2024-11-14` — rephrase TL;DR
 - `2024-11-14` — improve mermaid diagram
 - `2024-11-14` — capabilities — clarify wording
+- `2024-11-15` — more precise stack list
