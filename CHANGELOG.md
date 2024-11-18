@@ -34,3 +34,4 @@ This log tracks architectural and documentation refinements.
 - `2024-11-15` — rephrase capabilities
 - `2024-11-18` — capabilities — clarify wording
 - `2024-11-18` — production status update
+- `2024-11-18` — surface key invariants
