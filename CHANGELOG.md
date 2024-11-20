@@ -37,3 +37,4 @@ This log tracks architectural and documentation refinements.
 - `2024-11-18` — surface key invariants
 - `2024-11-20` — cross-link related repositories
 - `2024-11-20` — tighten decisions section
+- `2024-11-20` — link external references
