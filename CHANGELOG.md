@@ -39,3 +39,4 @@ This log tracks architectural and documentation refinements.
 - `2024-11-20` — tighten decisions section
 - `2024-11-20` — link external references
 - `2024-11-21` — badges + status
+- `2024-11-21` — cross-link related repositories
